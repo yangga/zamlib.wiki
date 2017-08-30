@@ -1,8 +1,8 @@
 Welcome to the zamlib wiki!
 
 + [base](base)
-  + [logging](base/logging)
-  + [dump](base/dump)
+  + [logging](logging)
+  + [dump](dump)
 
 + [net](net)
 
